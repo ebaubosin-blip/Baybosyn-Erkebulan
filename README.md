@@ -1,0 +1,2 @@
+# Baybosyn-Erkebulan
+My portfolio).
